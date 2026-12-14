@@ -10,4 +10,4 @@ dependencies = [
 ]
 
 [project.scripts]
-hello-world = "hello_world:main"
+llmcommit = "main:main"

@@ -1,7 +1,7 @@
 # LLM commit message genorator
 Usage:
 ```bash
-git commit -m $(commitmessage <diff>)
+git commit -m $(llmcommit <diff>)
 ```
 
 # AI IS A TOOL, NOT A REPLACEMENT
@@ -27,7 +27,7 @@ None of this project was written by AI. Yes, i acknowledge the irony of saying t
 do_commit(){
     git add -A
     diff = $(GIT_PAGER=cat git diff --staged)
-    message = commitmessage $diff
+    message = llmcommit $diff
     git commit -m $message
 }
 #run slow ai in background, log any output

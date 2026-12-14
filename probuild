@@ -4,7 +4,7 @@ do_commit(){
     git add -A
     diff=$(GIT_PAGER=cat git diff --staged)
     message=$(echo $diff | uv run --active main.py)
-    git commit -m "message"
+    git commit -m "$message"
 }
 #run slow ai in background, log any output
 

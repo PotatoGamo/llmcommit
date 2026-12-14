@@ -9,15 +9,15 @@ None of this project was written by AI. Yes, i acknowledge the irony of saying t
 
 # SETUP
 
-go to [google api dashboard](https://aistudio.google.com/u/0/api-keys)
-click `🔑 Create API KEY`
-name it `auto-commit-message`
-select the project thing and make a new one
-name EVERYTHING `auto-commit-message` (it might not be nessasary, but these instructions were written before i knew what was needed)
-click `create key`
-click `copy key`
-paste it into .env
-copy the key once you can
+1. go to [google api dashboard](https://aistudio.google.com/u/0/api-keys)
+2. click `🔑 Create API KEY`
+3. name it `auto-commit-message`
+4. select the project thing and make a new one
+5. name EVERYTHING `auto-commit-message` (it might not be nessasary, but these instructions were written before i knew what was needed)
+6. click `create key`
+7. click `copy key`
+8. paste it into .env
+9. copy the key once you can
 
 # example usage
 `build.sh`

@@ -1,16 +1,39 @@
 # LLM commit message genorator
 Usage:
 ```bash
-git commit -m ${commitmessage <diff>}
+git commit -m $(commitmessage <diff>)
 ```
 
 # AI IS A TOOL, NOT A REPLACEMENT
 None of this project was written by AI. Yes, i acknowledge the irony of saying this when this is an ai project. heres my stance. i think ai has its place. it is really great at dealing with dynamic things that code simply cant reasonably account for, but it is no replacement for a person doing a job. I am making this project so i can be better at acctualy using githubv without all my commits being "." or "update" or the infamous "fhjduaiosghfiuyodas". thats all this does
 
+# SETUP
+go to [google api dashboard](https://aistudio.google.com/u/0/api-keys)
+click `🔑 Create API KEY`
+name it `auto-commit-message`
+select the project thing and make a new one
+name EVERYTHING `auto-commit-message` (it might not be nessasary, but these instructions were written before i knew what was needed)
+click `create key`
+click `copy key`
+paste it into .env
+copy the key once you can
+
 # example usage
 `build.sh`
 ```bash
 #!/usr/bin/env bash
-git add -
+
+do_commit(){
+    git add -A
+    diff = $(GIT_PAGER=cat git diff --staged)
+    message = commitmessage $diff
+    git commit -m $message
+}
+#run slow ai in background, log any output
+do_commit > commit-$(date -u +"%Y-%m-%dT%H%MZ").log 2>&1 &
+
+cargo build
+./target/debug/helloworld
+
 
 ```

@@ -1,7 +1,7 @@
 [project]
-name = "llmcommit"
+name = "i-hate-dashm"
 version = "0.1.0"
-description = "Add your description here"
+description = "pipe a diff and get a commit message. an ai tool written purely by a human... the irony"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [

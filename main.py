@@ -37,7 +37,7 @@ def main():
     )
 
 
-    resp = requests.post(ENDPOINT_URL, headers=headers, data=data,timeout=5)
+    resp = requests.post(ENDPOINT_URL, headers=headers, data=data,timeout=15)
     '''
     {
         "steps": [

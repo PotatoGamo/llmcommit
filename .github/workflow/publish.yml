@@ -2,8 +2,7 @@ name: publish
 
 on:
   push:
-    tags:
-      - "v*"
+    branches: [ "master" ]
 
 permissions:
   contents: read

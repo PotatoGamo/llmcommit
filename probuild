@@ -3,7 +3,7 @@
 do_commit(){
     git add -A
     diff=$(GIT_PAGER=cat git diff --staged)
-    message=$(echo $diff | uv run --active main.py)
+    message=$(echo $diff | uv run llmcommit)
     git commit -m "$message"
 }
 #run slow ai in background, log any output
@@ -11,4 +11,5 @@ do_commit(){
 uv build
 
 mkdir -p ./log
-do_commit > ./log/commit-$(date -u +"%Y-%m-%dT%H%MZ").log 2>&1 &
+# do_commit > ./log/commit-$(date -u +"%Y-%m-%dT%H%MZ").log 2>&1 &
+do_commit
